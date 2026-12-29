@@ -10,7 +10,10 @@ concise answer grounded entirely in the retrieved policy text.
 > product, or legal obligation.
 
 ---
+## Live preview
 
+**URL:** [https://parcel-pilot.streamlit.app/](https://parcel-pilot.streamlit.app/)
+---
 ## ✨ Features
 
 - **Natural-language search** — ask questions like *"Can I return a damaged
