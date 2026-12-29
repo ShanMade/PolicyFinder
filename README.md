@@ -190,6 +190,7 @@ or general knowledge.
 ```
 PolicyFinder/
   app.py                         # Streamlit UI entry point
+  streamlit_app.py               # Deployment entry point (delegates to app.py)
   requirements.txt               # Python dependencies
   .env.example                   # Template for the API key
   .gitignore                     # Ignores .env, chroma_db/, venv, etc.
@@ -256,6 +257,8 @@ cp .env.example .env
 
 ```bash
 streamlit run app.py
+# or, using the deployment entry point (identical app):
+streamlit run streamlit_app.py
 ```
 
 Open the printed local URL in your browser. On first run, the index is empty —
@@ -317,11 +320,17 @@ sample policies (this makes a small number of embedding API calls).
 
 ## ☁️ Streamlit Community Cloud deployment
 
+The project ships with **`streamlit_app.py`**, the conventional entry-point
+file that Streamlit Community Cloud looks for. It simply delegates to
+`app.py`, so all application logic stays in one place and deployment needs no
+extra configuration.
+
 1. **Push** the repo to GitHub (see above).
 2. Go to **[Streamlit Community Cloud](https://cloud.streamlit.io/)** and click
    **New app**.
-3. Connect your GitHub repository and select the `app.py` file and the
-   `main` branch.
+3. Connect your GitHub repository. The platform will auto-detect
+   **`streamlit_app.py`** as the entry-point file (or select it manually) on
+   the `main` branch.
 4. **Set the secret:** in the app's **Secrets** settings, add:
 
    ```
