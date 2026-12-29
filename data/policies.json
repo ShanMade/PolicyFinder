@@ -1,0 +1,172 @@
+{
+  "_disclaimer": "All policies in this file are FICTIONAL and created solely for demonstration purposes as part of the PolicyFinder sample application. They do not represent any real company, product, or legal obligation.",
+  "policies": [
+    {
+      "policy_id": "REF-001",
+      "title": "Refund Policy Overview",
+      "category": "Refunds",
+      "content": "Customers who are not satisfied with a purchase may request a refund within 30 days of delivery. Refunds are issued to the original payment method used at checkout. Once approved, most refunds appear within 5 to 10 business days depending on your bank. Digital downloads are non-refundable unless they are defective. This is a fictional demonstration policy.",
+      "last_updated": "2025-03-12"
+    },
+    {
+      "policy_id": "REF-002",
+      "title": "Refund Eligibility",
+      "category": "Refunds",
+      "content": "A refund is eligible when the item is returned in its original condition, including packaging, accessories, and proof of purchase. Items marked as final sale, personalized products, and opened hygiene goods are not eligible for refunds. If you received the wrong item, the refund is processed immediately at no cost to you. This is a fictional demonstration policy.",
+      "last_updated": "2025-02-28"
+    },
+    {
+      "policy_id": "REF-003",
+      "title": "Refund Processing Time",
+      "category": "Refunds",
+      "content": "After we receive and inspect a returned item, refunds are approved within 2 business days. The money then travels through your payment provider and may take 5 to 10 business days to appear in your account. Credit card refunds are usually faster than bank transfers. You will receive an email confirmation when the refund is issued. This is a fictional demonstration policy.",
+      "last_updated": "2025-04-01"
+    },
+    {
+      "policy_id": "RET-001",
+      "title": "Return Policy",
+      "category": "Returns",
+      "content": "We accept returns of unused items within 30 days of the delivery date. To start a return, open a request from your order history and print the prepaid label we email you. Items must be returned with all original tags attached. Once we receive the parcel, the return is completed and any refund or exchange is arranged. This is a fictional demonstration policy.",
+      "last_updated": "2025-03-20"
+    },
+    {
+      "policy_id": "RET-002",
+      "title": "Return Window",
+      "category": "Returns",
+      "content": "The standard return window is 30 days from the date your order was delivered. Orders placed during the holiday season, between November 1 and December 31, may be returned until January 31 of the following year. Returns requested after the window may be accepted at our discretion as store credit only. This is a fictional demonstration policy.",
+      "last_updated": "2025-01-15"
+    },
+    {
+      "policy_id": "RET-003",
+      "title": "Return Shipping Costs",
+      "category": "Returns",
+      "content": "If the return is due to our error, such as a defective or wrongly shipped item, we cover the return shipping cost. For change-of-mind returns, the customer pays the return postage, which is deducted from the refund. Return shipping labels purchased through our portal cost a flat fee deducted automatically. This is a fictional demonstration policy.",
+      "last_updated": "2025-02-10"
+    },
+    {
+      "policy_id": "EXC-001",
+      "title": "Exchange Policy",
+      "category": "Exchanges",
+      "content": "You may exchange an item for a different color, size, or variant of equal value within 30 days of delivery. Exchanges for a higher-priced item require payment of the price difference. If the requested variant is out of stock, we will offer a refund or store credit instead. This is a fictional demonstration policy.",
+      "last_updated": "2025-03-05"
+    },
+    {
+      "policy_id": "EXC-002",
+      "title": "Size Exchange",
+      "category": "Exchanges",
+      "content": "Clothing and footwear can be exchanged for a different size free of charge within 30 days, as long as the original item is unworn and the tags remain attached. We recommend checking the size guide before ordering to reduce exchanges. Return postage for size exchanges is covered by us the first time per order. This is a fictional demonstration policy.",
+      "last_updated": "2025-02-22"
+    },
+    {
+      "policy_id": "DMG-001",
+      "title": "Damaged Product Policy",
+      "category": "Damaged products",
+      "content": "If your product arrives damaged, you are entitled to a free replacement or a full refund, including the original shipping cost. Damage caused by the carrier during transit is covered under this policy. Please keep the original packaging as it may be needed for the carrier investigation. This is a fictional demonstration policy.",
+      "last_updated": "2025-04-10"
+    },
+    {
+      "policy_id": "DMG-002",
+      "title": "Reporting Damaged Items",
+      "category": "Damaged products",
+      "content": "Report damaged items within 48 hours of delivery by uploading photos of the damage and the shipping box. Our support team reviews reports within one business day and arranges a replacement or refund. Late reports are still considered but may require additional evidence. This is a fictional demonstration policy.",
+      "last_updated": "2025-03-18"
+    },
+    {
+      "policy_id": "LST-001",
+      "title": "Lost Parcel Policy",
+      "category": "Lost parcels",
+      "content": "If a tracked parcel shows no movement for 7 consecutive days or is marked delivered but never arrived, we open a lost parcel investigation. While the investigation is open, we can reship the order or issue a full refund at your choice. Lost parcels are covered by our shipping protection at no extra cost. This is a fictional demonstration policy.",
+      "last_updated": "2025-04-15"
+    },
+    {
+      "policy_id": "LST-002",
+      "title": "Missing Parcel Investigation",
+      "category": "Lost parcels",
+      "content": "When a parcel is reported missing, we contact the carrier and file a trace request. Investigations usually complete within 5 to 10 business days. If the carrier confirms loss, we refund or reship immediately. You will receive status updates by email throughout the process. This is a fictional demonstration policy.",
+      "last_updated": "2025-03-30"
+    },
+    {
+      "policy_id": "DLV-001",
+      "title": "Delivery Delay Policy",
+      "category": "Delivery delays",
+      "content": "If a standard delivery is delayed beyond the estimated window by more than 5 business days, we offer a shipping fee refund or a 10 percent store credit. Delays caused by severe weather or customs are excluded from this guarantee. You can check live tracking at any time from your order page. This is a fictional demonstration policy.",
+      "last_updated": "2025-02-18"
+    },
+    {
+      "policy_id": "DLV-002",
+      "title": "Estimated Delivery Times",
+      "category": "Delivery delays",
+      "content": "Standard shipping takes 3 to 7 business days, express shipping takes 1 to 3 business days, and international shipping takes 7 to 14 business days. Delivery estimates begin from the date the order is dispatched, not the date it is placed. Remote areas may require an additional 2 business days. This is a fictional demonstration policy.",
+      "last_updated": "2025-01-25"
+    },    {
+      "policy_id": "CAN-001",
+      "title": "Order Cancellation Policy",
+      "category": "Order cancellations",
+      "content": "You may cancel an order free of charge before it is dispatched from our warehouse. Cancellation requests are processed instantly through the order page and the refund is issued within 2 business days. Once an order enters the dispatch stage, it can no longer be cancelled and must instead be returned. This is a fictional demonstration policy.",
+      "last_updated": "2025-03-08"
+    },
+    {
+      "policy_id": "CAN-002",
+      "title": "Cancelling After Dispatch",
+      "category": "Order cancellations",
+      "content": "Orders that have already been dispatched cannot be cancelled but can be refused at delivery or returned using our standard return process. If you refuse delivery, the parcel returns to us and we issue a refund minus the return shipping cost. Contact support as soon as possible to flag a dispatched order you wish to stop. This is a fictional demonstration policy.",
+      "last_updated": "2025-02-14"
+    },
+    {
+      "policy_id": "PAY-001",
+      "title": "Accepted Payment Methods",
+      "category": "Payment methods",
+      "content": "We accept Visa, Mastercard, American Express, PayPal, Apple Pay, and Google Pay. Bank transfers are accepted for wholesale orders only. All payments are processed in your selected currency at checkout. We do not accept cash on delivery for online orders. This is a fictional demonstration policy.",
+      "last_updated": "2025-01-30"
+    },
+    {
+      "policy_id": "PAY-002",
+      "title": "Payment Security",
+      "category": "Payment methods",
+      "content": "All payment information is encrypted with industry-standard TLS and processed by PCI-DSS compliant providers. We never store your full card number on our servers. Suspicious transactions may be held for verification to protect your account. You can enable two-factor authentication for extra security. This is a fictional demonstration policy.",
+      "last_updated": "2025-03-22"
+    },
+    {
+      "policy_id": "PAY-003",
+      "title": "Failed Payments",
+      "category": "Payment methods",
+      "content": "If a payment fails, the order is not created and no charge is made. Common reasons include insufficient funds, an expired card, or a blocked transaction by your bank. You can retry with a different method or contact your bank to approve the payment. Failed attempts are never stored or retried automatically. This is a fictional demonstration policy.",
+      "last_updated": "2025-02-05"
+    },
+    {
+      "policy_id": "WAR-001",
+      "title": "Product Warranty",
+      "category": "Warranty",
+      "content": "Most electronics include a 12-month limited warranty covering manufacturing defects. The warranty does not cover accidental damage, water damage, or normal wear and tear. Proof of purchase is required to claim the warranty. Extended warranty plans are available at checkout. This is a fictional demonstration policy.",
+      "last_updated": "2025-04-05"
+    },
+    {
+      "policy_id": "WAR-002",
+      "title": "Warranty Claim Process",
+      "category": "Warranty",
+      "content": "To start a warranty claim, submit a support ticket with your order number and a description of the fault. If approved, we repair the item, replace it, or refund it at our discretion. Return shipping for approved warranty claims is free. Claims are usually resolved within 10 business days of receiving the item. This is a fictional demonstration policy.",
+      "last_updated": "2025-03-28"
+    },
+    {
+      "policy_id": "SUP-001",
+      "title": "Customer Support Channels",
+      "category": "Customer support",
+      "content": "Our customer support team can be reached by live chat, email at support@example.com, and a toll-free phone line during business hours. Live chat is the fastest channel for order and refund questions. A help center with articles is available at any time. This is a fictional demonstration policy.",
+      "last_updated": "2025-01-20"
+    },
+    {
+      "policy_id": "SUP-002",
+      "title": "Support Response Times",
+      "category": "Customer support",
+      "content": "Live chat responses are typically instant during operating hours. Emails are answered within 24 hours on business days. Phone wait times average under 5 minutes. Urgent issues such as lost parcels and damaged goods are prioritized in the queue. This is a fictional demonstration policy.",
+      "last_updated": "2025-02-26"
+    },
+    {
+      "policy_id": "SUP-003",
+      "title": "Escalation Procedure",
+      "category": "Customer support",
+      "content": "If a support agent cannot resolve your issue, you may request escalation to a senior specialist. Escalations are reviewed within 2 business days and may involve a manager call. For unresolved disputes, we offer mediation through our customer care office. Keep your ticket number for reference. This is a fictional demonstration policy.",
+      "last_updated": "2025-03-15"
+    }
+  ]
+}
